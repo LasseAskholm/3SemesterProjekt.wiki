@@ -4,7 +4,7 @@
 * **Present:** Lasse, vacation. Christian, late (09.38)
 * **What was done:** Started Project Proposal
 * **For next time:** Victor: Introduction, Lucas: Risks, Rasmus: Method, Christian: Theory
-* **Next meeting:** Monday 12.15, at the School
+* **Next meeting:** Monday 20/9 12.15, at the School
 
 
 

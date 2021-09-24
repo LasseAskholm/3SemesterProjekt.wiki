@@ -14,7 +14,7 @@
 * **For next time:** Victor: Introduction, Lucas: Risks, Rasmus: Method, Christian: Theory, Aksel: Requirements
 * **Next meeting:** Monday 20/9 12.15, at the School
 
-# Week 38 - 24-9-21
+# Week 38 - 24-9-2021
 * **Place:** Discord
 * **Time:** 9.00 - 10.30
 * **Absent:** Victor

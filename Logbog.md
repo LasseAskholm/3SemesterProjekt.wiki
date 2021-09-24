@@ -20,6 +20,6 @@
 * **Absent:** Victor
 * **Note:** Meeting on Monday 20/9 was cancelled due to an Emergency
 * **What was done:** Worked on project proposal draft
-* **For next time:** Victor: ?
-* **Next meeting:** ?
+* **For next time:** 
+* **Next meeting:** Monday 27/9 12.15 (if feedback recieved) else Friday 1/10 10.00-14.00 (including supervisor meeting 10.30-11.00)
 

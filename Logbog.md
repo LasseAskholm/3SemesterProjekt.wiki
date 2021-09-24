@@ -1,4 +1,4 @@
-# Uge 37 - 13-09-2021
+# Week 37 - 13-09-2021
 * **Place:** The school
 * **Time:** 12 -13
 * **Present:** Everyone

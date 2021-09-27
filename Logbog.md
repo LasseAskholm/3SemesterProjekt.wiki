@@ -23,3 +23,6 @@
 * **For next time:** 
 * **Next meeting:** Monday 27/9 12.15 (if feedback recieved) else Friday 1/10 10.00-14.00 (including supervisor meeting 10.30-11.00)
 
+# Week 39 - 27-09-2021
+* **Note:** Meeting cancelled as planned, due to no feedback yet.
+

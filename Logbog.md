@@ -26,3 +26,11 @@
 # Week 39 - 27-09-2021
 * **Note:** Meeting cancelled as planned, due to no feedback yet.
 
+# Week 39 - 01-10-2021
+* **Place:** School
+* **Time:** 10.00 - 13.30
+* **Absent:** Lucas
+* **Note:** Christian late (10.45)
+* **What was done:** Supervisor meeting. Set up of Github, java project, database and simulation connection
+* **For next time:** Database tables. Setup simulation for everyone. Connect to Database and github
+* **Next meeting:** Friday 8/10 10.00-14.00

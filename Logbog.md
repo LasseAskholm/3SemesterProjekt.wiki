@@ -34,3 +34,14 @@
 * **What was done:** Supervisor meeting. Set up of Github, java project, database and simulation connection
 * **For next time:** Database tables. Setup simulation for everyone. Connect to Database and github
 * **Next meeting:** Friday 8/10 10.00-14.00
+
+
+# Week 40 - 08-10-2021
+* **Place:** School
+* **Time:** 9:30 - 10.20
+* **Absent:** Lucas, Christian, Victor
+* **Note:** 
+* **What was done:** Review meeting with group 2. Had a lot of interesting and valuable discussions. Helped us a lot. Small group meeting afterwards to discuss internal group dynamics. Set two meetings for next week.
+* **For next time:** 
+* **Next meeting:** Friday 13/10 10.00-14.00
+

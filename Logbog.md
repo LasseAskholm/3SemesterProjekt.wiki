@@ -45,3 +45,12 @@
 * **For next time:** 
 * **Next meeting:** Friday 13/10 10.00-14.00
 
+# Week 41 - 13-10-2021
+* **Place:** School
+* **Time:** 10:15 - 11.30
+* **Absent:** Lasse (Discord)
+* **Note:** Meeting regarding absence and being late
+* **What was done:** Discussed how to improve attendance. Discussed reviews and made task for everyone for friday. See document Things to improve
+* **For next time:** Finish assigned sections
+* **Next meeting:** Friday 15/10 10.00-14.00 Discord
+

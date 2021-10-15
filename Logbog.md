@@ -54,3 +54,12 @@
 * **For next time:** Finish assigned sections
 * **Next meeting:** Friday 15/10 10.00-14.00 Discord
 
+# Week 41 - 15-10-2021
+* **Place:** Discord
+* **Time:** 10:00 - 11:15
+* **Absent:** 
+* **Note:** Finishing the project proposal
+* **What was done:** Everyone did their assigned task. We discussed the subquestions of the project definition, corrected general errors in the document and finished the proposal.
+* **For next time:** Look for a solution on, how to build our system.
+* **Next meeting:** Monday 25/10 12.00-14.00 Beer machine
+

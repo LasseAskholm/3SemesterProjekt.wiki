@@ -63,3 +63,12 @@
 * **For next time:** Look for a solution on, how to build our system.
 * **Next meeting:** Monday 25/10 12.00-14.00 Beer machine
 
+# Week 43 - 25-10-2021
+* **Place:** School
+* **Time:** 10:00 - 12:00
+* **Absent:** Lucas (discord), Victor (discord)
+* **Note:** Connecting to the beer machine
+* **What was done:** We connected to the beer machine and attempted to read some values.
+* **For next time:** Look into further implementation of the system.
+* **Next meeting:** 
+

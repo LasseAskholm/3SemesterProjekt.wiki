@@ -80,3 +80,12 @@
 * **What was done:** We managed to connect to the simulation and. We encountered some problems with controlling the machine. We didnt solve all the problems but we are getting help for next time.
 * **For next time:** 
 * **Next meeting: 12/11/2021 at 10:00** 
+
+# Week 45 - 12-11-2021
+* **Place:** Online
+* **Time:** ) 10:00 - 14:00
+* **Absent:** Victor
+* **Note:** Meeting with supervisor and continue work
+* **What was done:** Talked with supervisor in regards to the exam. Created tables and seeders for the database.
+* **For next time:** 
+* **Next meeting: 19/11/2021 at 10:00** 

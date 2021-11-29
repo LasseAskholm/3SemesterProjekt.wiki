@@ -89,3 +89,11 @@
 * **What was done:** Talked with supervisor in regards to the exam. Created tables and seeders for the database.
 * **For next time:** 
 * **Next meeting: 19/11/2021 at 10:00** 
+
+# Week 47 - 26-11-2021
+* **Place:** Discord
+* **Time:** 10-13
+* **Present:** Everyone
+* **What was done:** Lasse and Aksel worked on the java code for our project. Rasmus and Victor worked on usecases for the project. Lucas and Christian worked on the frontend in phpstorm.  
+* **For next time:** 
+* **Next meeting:** Monday 29-11-2021

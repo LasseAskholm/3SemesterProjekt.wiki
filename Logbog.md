@@ -113,3 +113,11 @@
 * **What was done:** Looked at everyones contribution to the report and went over adjustments. Continued work on frontend and backend
 * **For next time:** 
 * **Next meeting:** Friday 10-12-2021
+
+# Week 49 - 10-12-2021
+* **Place:** Discord
+* **Time:** 10-11:30
+* **Present:** Everyone
+* **What was done:** Had a meeting with Parisa about how far we are with the project and what we are missing. OEE calculation is very important. We made sure that everyone was on the same page about our database and everything.
+* **For next time:** Rasmus and Lucas on GUI. Aksel and Lasse on sim data. Victor on OEE. Christian merge of frontend main and then helps with GUI
+* **Next meeting:** Monday 13-12-2021

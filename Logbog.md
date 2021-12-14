@@ -120,4 +120,12 @@
 * **Present:** Everyone
 * **What was done:** Had a meeting with Parisa about how far we are with the project and what we are missing. OEE calculation is very important. We made sure that everyone was on the same page about our database and everything.
 * **For next time:** Rasmus and Lucas on GUI. Aksel and Lasse on sim data. Victor on OEE. Christian merge of frontend main and then helps with GUI
-* **Next meeting:** Monday 13-12-2021
+* **Next meeting:** Tuesday 14-12-2021
+
+# Week 50 - 14-12-2021
+* **Place:** Discord
+* **Time:** 10-10:20
+* **Present:** Victor absent
+* **What was done:** Showed what we had worked on since last meeting. We planned what we had to work on until next meeting
+* **For next time:** Aksel and Lasse, Backend. Christian and Rasmus, Frontend. Lucas, project report.
+* **Next meeting:** Thursday 16-12-2021

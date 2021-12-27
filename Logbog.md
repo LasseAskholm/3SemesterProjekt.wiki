@@ -106,7 +106,7 @@
 * **For next time:** Lasse and Aksel, write about implementation java. Lucas and Christian, write about implementation of frontend in laravel. Victor, write about the use of the 4 courses. Rasmus, finish writing about usecase and making the diagrams.
 * **Next meeting:** Friday 03-12-2021
 
-# Week 49 - 03-12-2021
+# Week 48 - 03-12-2021
 * **Place:** Discord
 * **Time:** 10-13:30
 * **Present:** Everyone

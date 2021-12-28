@@ -129,3 +129,59 @@
 * **What was done:** Showed what we had worked on since last meeting. We planned what we had to work on until next meeting
 * **For next time:** Aksel and Lasse, Backend. Christian and Rasmus, Frontend. Lucas, project report.
 * **Next meeting:** Thursday 16-12-2021
+
+# Week 50 - 16-12-2021
+* **Place:** Discord
+* **Time:** 10-12
+* **Present:** 
+* **What was done:** We discussed what was needed in our system to have a prototype of the functions ready and assigned it between the group members.
+* **For next time:** Aksel and Lasse, Backend. Christian, Rasmus and Lucas, Frontend. Victor formal aspect of the report.
+* **Next meeting:** Friday 17-12-2021
+
+# Week 50 - 17-12-2021
+* **Place:** Discord
+* **Time:** 10-12
+* **Present:** 
+* **What was done:** Was ment to have a meeting with our supervisor, but it got cancelled. Showed what we had made for the day and assigned work for next meeting.
+* **For next time:** Rasmus, Christian and Lasse, focus on editing the project report. Victor, Lucas and Aksel, needed a break for the weekend.
+* **Next meeting:** Monday 20-12-2021
+
+# Week 51 - 20-12-2021
+* **Place:** Discord
+* **Time:** 10-14
+* **Present:** 
+* **What was done:** We assigned Rasmus and Christian to work on minor bugs in the frontend, Aksel and Lasse to work on sending data to the batch report, hyperlinks and making batch IDs unique. Lucas and Victor to work on the report.
+* **For next time:** Aksel, Lasse, Christian and Rasmus, finish their assigned work. Victor and Lucas, formal aspect of the report.
+* **Next meeting:** Tuesday 21-12-2021
+
+# Week 51 - 21-12-2021
+* **Place:** Discord
+* **Time:** 10-12
+* **Present:** 
+* **What was done:** Aksel collected data for Victor, so he could calculate the OOE value for the products. Lasse made some UI changes to the frontend. Christian and Rasmus fixed a problem we had with ghost data. Lucas worked on the discussion for the report.
+* **For next time:** everyone to finish what they were working on today
+* **Next meeting:** Wednesday 22-12-2021
+
+# Week 51 - 22-12-2021
+* **Place:** Discord
+* **Time:** 10-12
+* **Present:** 
+* **What was done:** Victor and Aksel made charts and calculations for OOE. Lasse and Christian continued on the report. Rasmus added an outline for the OOE values in the frontend. 
+* **For next time:** everyone to finish what they were working on today
+* **Next meeting:** Thursday 23-12-2021
+
+# Week 51 - 23-12-2021
+* **Place:** Discord
+* **Time:** 10-11
+* **Present:** 
+* **What was done:** Everyone worked on finishing the report
+* **For next time:** Get the report as close as possible to finished
+* **Next meeting:** Monday 27-12-2021
+
+# Week 52 - 27-12-2021
+* **Place:** Discord
+* **Time:** 10-11
+* **Present:** 
+* **What was done:** Lasse filmed the video for our code. everyone else read and commented on the report.
+* **For next time:** everyone to read the report and comment on it
+* **Next meeting:** Tuesday 28-12-2021
